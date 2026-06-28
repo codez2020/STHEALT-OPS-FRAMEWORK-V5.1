@@ -1,0 +1,1 @@
+O:18:"PHPObjectInjection":2:{s:4:"user";s:5:"admin";s:4:"pass";s:12:"p4ssw0rd1234";}

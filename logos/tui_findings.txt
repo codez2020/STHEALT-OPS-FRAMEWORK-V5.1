@@ -1,0 +1,20 @@
+┌────────────────────────────────────────────────────────────┐
+│  VULNERABILITY FINDINGS PANEL                  [_][□][X]  │
+├────────────────────────────────────────────────────────────┤
+│ ID   Severity  Type                 Path              Status│
+│ ────────────────────────────────────────────────────────── │
+│ #01  ● CRITICAL SQL Injection      /api/login?id=1   [✓]  │
+│ #02  ● CRITICAL Auth Bypass        /admin/           [✓]  │
+│ #03  ● HIGH     XSS Reflected      /search?q=        [✓]  │
+│ #04  ● HIGH     LFI                /download?file=   [─]  │
+│ #05  ● HIGH     SSRF               /api/fetch        [─]  │
+│ #06  ● MEDIUM   CORS Misconfig     /api/*            [✓]  │
+│ #07  ● MEDIUM   Open Redirect      /redirect?url=    [─]  │
+│ #08  ● MEDIUM   Host Header Inj    /                 [─]  │
+│ #09  ● LOW      Missing HSTS       /                 [✓]  │
+│ #10  ● LOW      Server Leak        /server-status    [─]  │
+│ #11  ● INFO     PHP Version Disc   /                 [─]  │
+│ #12  ● INFO     Directory Listing  /uploads/         [─]  │
+├────────────────────────────────────────────────────────────┤
+│ [EXPLOIT] [REPORT] [VERIFY] [FILTER] [EXPORT CSV] [DETAIL]│
+└────────────────────────────────────────────────────────────┘

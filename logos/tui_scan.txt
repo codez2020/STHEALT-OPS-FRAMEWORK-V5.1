@@ -1,0 +1,23 @@
+┌────────────────────────────────────────────────────────────┐
+│  STEALTH-OPS FRAMEWORK v5.1                    [_][□][X]  │
+├────────────────────────────────────────────────────────────┤
+│  File  Edit  View  Scan  Modules  Tools  Help              │
+├────────────────────────────────────────────────────────────┤
+│ ┌────────────────────────────────────────────────────────┐ │
+│ │ [+] Target: sarouty.ma                                 │ │
+│ │ [+] Resolving DNS... 5.196.26.134                      │ │
+│ │ [+] Port scan: 80 open, 443 open, 22 filtered          │ │
+│ │ [+] WAF detected: Cloudflare                           │ │
+│ │ [+] Running SQLi Engine v5.1                           │ │
+│ │ [+] Testing error-based SQLi... 35 payloads            │ │
+│ │ [!] Parameter 'id' appears injectable                  │ │
+│ │ [+] Extracting DB version... MySQL 8.0.32              │ │
+│ │ [+] Boolean blind: True/False differential detected    │ │
+│ │ [!] Critical: UNION-based SQLi confirmed               │ │
+│ │ [+] Extracting data... [###################...] 85%    │ │
+│ │ [+] Database: 'clients_db' | Tables: 14                │ │
+│ └────────────────────────────────────────────────────────┘ │
+├────────────────────────────────────────────────────────────┤
+│ Findings: 23 │ Critical: 4 │ High: 8 │ Med: 7 │ Low: 4   │
+│ Requests: 1,847 │ Duration: 00:04:23 │ Threads: 100      │
+└────────────────────────────────────────────────────────────┘

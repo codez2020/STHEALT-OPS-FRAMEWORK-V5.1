@@ -1,0 +1,24 @@
+┌────────────────────────────────────────────────────────────┐
+│  REQUEST INTERCEPTOR & REPEATER                [_][□][X]  │
+├────────────────────────────────────────────────────────────┤
+│ ┌─ Request ───────────────────────────────────────────────┐│
+│ │ GET /api/login?id=1&admin=true HTTP/1.1                ││
+│ │ Host: sarouty.ma                                       ││
+│ │ User-Agent: StealthOps/5.1                             ││
+│ │ Cookie: PHPSESSID=abc123def456                         ││
+│ │ Authorization: Bearer eyJhbGciOiJIUzI1NiIs...          ││
+│ │                                                        ││
+│ │ [RAW] [PARAMS] [HEADERS] [COOKIES] [AUTH] [HEX]       ││
+│ └────────────────────────────────────────────────────────┘│
+│ ┌─ Response ──────────────────────────────────────────────┐│
+│ │ HTTP/1.1 200 OK                                        ││
+│ │ Server: nginx/1.24                                     ││
+│ │ Content-Type: application/json                         ││
+│ │                                                        ││
+│ │ {"status":"success","data":{"user":"admin","role":...  ││
+│ │                                                        ││
+│ │ [PRETTY] [RAW] [HEX] [TREE] [RENDER]                  ││
+│ └────────────────────────────────────────────────────────┘│
+├────────────────────────────────────────────────────────────┤
+│ Status: 200 OK │ Size: 2.4 KB │ Time: 347ms │ [SEND] [X]│
+└────────────────────────────────────────────────────────────┘

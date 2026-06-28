@@ -1,0 +1,19 @@
+┌────────────────────────────────────────────────────────────┐
+│  DATABASE EXTRACTION ENGINE                    [_][□][X]  │
+├────────────────────────────────────────────────────────────┤
+│ Connection ─────────────────────────────────────────────── │
+│                                                     ╔════╗ │
+│  Target:  sarouty.ma:3306      Status: ● Connected  ║ ▼ ║ │
+│  DBMS:    MySQL 8.0.32         User:   db_admin     ╚════╝ │
+│  Schema:  clients_db           Port:  3306                  │
+├────────────────────────────────────────────────────────────┤
+│ Tables                    │ Columns              │ Rows    │
+│ ──────────────────────────┼──────────────────────┼───────── │
+│  users                    │ id, username, pass   │ 12,384  │
+│  clients                  │ id, name, email      │ 45,291  │
+│  payments                 │ id, amount, date     │ 128,443 │
+│  sessions                 │ token, uid, expiry   │ 2,391   │
+│  logs                     │ id, action, timestamp│ 892,112 │
+├────────────────────────────────────────────────────────────┤
+│ [EXPORT] [DUMP ALL] [SEARCH] [FILTER] [DISCONNECT]        │
+└────────────────────────────────────────────────────────────┘

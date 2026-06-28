@@ -1,0 +1,21 @@
+┌────────────────────────────────────────────────────────────┐
+│  NETWORK SECURITY SCANNER                      [_][□][X]  │
+├────────────────────────────────────────────────────────────┤
+│ Port    Service    Version           State                 │
+│ ────────────────────────────────────────────────────────── │
+│ 22/tcp  SSH        OpenSSH 8.9       ● open    [≡≡≡≡≡≡≡]  │
+│ 25/tcp  SMTP       Postfix 3.6       ● open    [≡≡≡≡    ]  │
+│ 80/tcp  HTTP       Nginx 1.24        ● open    [≡≡≡≡≡≡≡]  │
+│ 443/tcp HTTPS       Nginx 1.24       ● open    [≡≡≡≡≡≡≡]  │
+│ 3306/tcp MySQL      8.0.32           ● filtered [≡≡      ]  │
+│ 5432/tcp PostgreSQL 15.2            ● filtered [≡       ]  │
+│ 6379/tcp Redis      7.0             ● filtered [≡       ]  │
+│ 8080/tcp HTTP-proxy  -               ● closed   [        ]  │
+│ 8443/tcp HTTPS-alt   -               ● closed   [        ]  │
+├───────────┬────────────────────────────────────────────────┤
+│ SSL/TLS   │ Cipher: TLS_AES_256_GCM_SHA384                │
+│           │ Cert: Let's Encrypt (expires 2026-09-21)      │
+│           │ HSTS: Enabled (max-age=31536000)              │
+├───────────┴────────────────────────────────────────────────┤
+│ Open: 6 │ Filtered: 3 │ Closed: 991 │ Scan time: 00:00:47 │
+└────────────────────────────────────────────────────────────┘

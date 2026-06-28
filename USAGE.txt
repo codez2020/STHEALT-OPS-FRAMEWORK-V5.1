@@ -1,0 +1,163 @@
+==============================================================================
+   STEALTH-OPS FRAMEWORK V5.1 - Quick Usage Guide
+==============================================================================
+
+EXECUTION POLICY
+----------------
+
+  PowerShell restricts script execution by default. Run this once:
+
+    Set-ExecutionPolicy RemoteSigned -Force
+
+  Or launch with bypass:
+
+    powershell -NoProfile -ExecutionPolicy Bypass -File .\StealthOpsFramework.ps1 -Target example.com
+
+
+CLI USAGE
+---------
+
+  .\StealthOpsFramework.ps1 -Target <domain> [options]
+  .\StealthOpsFramework.ps1 -TargetList <file> [options]
+  .\StealthOpsFramework.ps1 -Help
+
+  Wallet & Crypto Scan:
+    .\StealthOpsFramework.ps1 -Target example.com -Module Crypto
+
+
+EXAMPLES
+--------
+
+  Basic scan:
+    .\StealthOpsFramework.ps1 -Target example.com
+
+  Specific modules:
+    .\StealthOpsFramework.ps1 -Target example.com -Module Web,Network
+
+  Skip port scan:
+    .\StealthOpsFramework.ps1 -Target example.com -NoPortScan
+
+  Aggressive fuzzing:
+    .\StealthOpsFramework.ps1 -Target example.com -FuzzLevel Insane
+
+  Stealth mode:
+    .\StealthOpsFramework.ps1 -Target example.com -Stealth -DelayMs 2000
+
+
+GUI USAGE
+---------
+
+  PowerShell:
+    .\StealthOpsGUI.ps1
+
+  Executable:
+    double-click StealthOps.exe
+
+  The GUI provides:
+    - Target/URL input fields
+    - Module checkboxes (Database, SQLi Engine, Web Scanner, Network Sec,
+      Exploit Engine, All)
+    - Fuzz level / threads / timeout controls
+    - Option toggles (stealth, no-port-scan, no-dir-enum, no-sqli-test,
+      deep-extract, full-dump, clear-logs)
+    - Start / Stop buttons
+    - Real-time color-coded console output
+    - Findings table with severity, type, URL, and confidence
+    - Resizable window (1024x600 minimum)
+
+
+COMMAND-LINE PARAMETERS
+-----------------------
+
+  Target (one required):
+    -Target <domain>         Single target (e.g. example.com)
+    -TargetList <file>       File with one target per line (# comments ignored)
+
+  Module Selection:
+    -Module <name[s]>        Modules: All, Database, SQLi, Web, Network, Exploit
+                             Default: All. Separate multiple with commas.
+
+  Scan Control:
+    -NoPortScan              Skip port scanning
+    -NoDirEnum               Skip directory enumeration
+    -NoSQLiScan              Skip SQL injection testing
+    -Threads <n>             Concurrent threads (default 50)
+    -Timeout <n>             HTTP timeout in seconds (default 8)
+
+  Fuzzing:
+    -FuzzLevel <level>       Light | Normal | Aggressive (default Aggressive)
+    -Stealth                 Enable stealth mode (implies DelayMs >= 1500)
+    -DelayMs <n>             Delay between requests in ms
+
+  Extraction:
+    -DeepExtract             Deep SQLi data extraction mode
+    -FullDump                Full database dump via UNION SQLi
+
+  Output:
+    -Output <path>           Report output directory (default: .\Reports)
+    -NoBanner                Suppress startup banner
+    -Quiet                   Minimal console output
+    -ClearLogs               Clear cache before scan
+
+  Request Configuration:
+    -Url <string>            Custom base URL
+    -Cookie <string>         Cookie header value
+    -Proxy <url>             HTTP proxy (e.g. http://127.0.0.1:8080)
+
+  Help:
+    -Help                    Show detailed help
+
+
+MODULES
+-------
+
+  Database      DB port scan, fingerprint, SQLi extraction, auth bypass,
+                file read, command execution testing.
+
+  SQLi          Advanced SQL injection engine: error-based, UNION, boolean
+                blind, time-based blind, stacked queries, OOB exfiltration,
+                WAF detection, NoSQL injection.
+
+  Web           XSS, LFI, SSRF, RCE, SSTI, XXE, CORS, open redirect, host
+                header injection, HTML/CSRF testing, command injection,
+                directory enumeration, Log4j scanning, GraphQL introspection.
+
+  Network       Port scan (top 1000), service detection, SSL/TLS header
+                analysis, WAF/firewall fingerprinting, DNS, IDS/IPS testing.
+
+  Exploit       CVE pattern matching from server headers, technology-based
+                exploit suggestions, Metasploit module mapping.
+
+
+OUTPUT LOCATIONS
+----------------
+
+  CLI script:         StealthOpsFramework.ps1
+  GUI script:         StealthOpsGUI.ps1
+  GUI executable:     StealthOps.exe (built by Build-EXE.ps1)
+  CLI executable:     StealthOps-CLI.exe (built by Build-EXE.ps1)
+  Build script:       Build-EXE.ps1
+  Configuration:      config.jsonc
+  Modules:            Modules\*.ps1
+  Wordlists:          Wordlists\*.txt
+  Reports:            Reports\report_<domain>.*
+  This file:          USAGE.txt
+
+
+BUILDING EXECUTABLES
+--------------------
+
+  Install ps2exe module (one-time):
+    Install-Module -Name ps2exe -Force
+
+  Build both EXEs:
+    .\Build-EXE.ps1
+
+  Build specific:
+    .\Build-EXE.ps1 -GUI
+    .\Build-EXE.ps1 -CLI
+
+
+==============================================================================
+  Authorized security testing only. Report responsibly.
+==============================================================================

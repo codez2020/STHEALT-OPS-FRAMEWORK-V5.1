@@ -1,0 +1,23 @@
+┌────────────────────────────────────────────────────────────┐
+│  RECONNAISSANCE ENGINE                         [_][□][X]  │
+├────────────────────────────────────────────────────────────┤
+│ ┌───── Subdomains ─────┐ ┌───── DNS Records ────────────┐ │
+│ │ ● api.sarouty.ma     │ │ │ A:      5.196.26.134       │ │
+│ │ ● mail.sarouty.ma   │ │ │ MX:     mail.sarouty.ma    │ │
+│ │ ● admin.sarouty.ma  │ │ │ NS:     ns1.ovh.net         │ │
+│ │ ● cdn.sarouty.ma    │ │ │ TXT:    v=spf1 include:...  │ │
+│ │ ● dev.sarouty.ma    │ │ │ CNAME:  www → sarouty.ma   │ │
+│ │ ● blog.sarouty.ma   │ │ │ SOA:    dns.ovh.net         │ │
+│ │ ● ftp.sarouty.ma    │ │ └────────────────────────────┘ │
+│ │ ● jenkins.sarouty.ma│ │                                │ │
+│ │ ● gitlab.sarouty.ma │ │ ┌───── Tech Stack ───────────┐ │
+│ │ ● staging.sarouty.ma│ │ │ ● PHP 8.1                 │ │
+│ └────────────────────────┘ │ ● Laravel 10             │ │
+│ ┌───── IP Ranges ───────┐ │ ● MySQL 8.0.32           │ │
+│ │ 5.196.26.0/24         │ │ ● Nginx 1.24             │ │
+│ │ 5.196.27.0/24         │ │ ● Redis 7.0              │ │
+│ └────────────────────────┘ │ ● Cloudflare WAF         │ │
+│                            └────────────────────────────┘ │
+├────────────────────────────────────────────────────────────┤
+│ Subdomains: 23 │ Resolved: 19 │ Alive: 14 │ Techs: 12    │
+└────────────────────────────────────────────────────────────┘

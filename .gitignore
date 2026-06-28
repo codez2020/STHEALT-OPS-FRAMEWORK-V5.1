@@ -1,0 +1,49 @@
+# Build artifacts
+*.exe
+*.dll
+*.msi
+
+# PowerShell cache & temp
+*.ps1xml
+*.ps2exe*
+*.tmp
+*.temp
+
+# Reports (generated output)
+Reports/*.html
+Reports/*.txt
+Reports/*.csv
+Reports/*.json
+Reports/*.log
+
+# Wordlists (keep structure, but ignore large downloaded lists if any)
+Wordlists/*.tmp
+
+# Logs
+*.log
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# SOCKS proxies (may contain sensitive data)
+socks5-proxies.txt
+
+# Node (if any frontend)
+node_modules/
+
+# Python (if any embedded scripts)
+__pycache__/
+*.pyc
+*.pyo
+
+# Config with secrets (user should generate their own)
+# config.jsonc  # kept as template; user can customize locally
